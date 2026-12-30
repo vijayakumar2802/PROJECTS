@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#170e33"/>
+      <stop offset="50%" stop-color="#090c1c"/>
+      <stop offset="100%" stop-color="#051c2c"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="pGrad" x1="16" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e879f9"/>
+      <stop offset="52%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="4"/>
+  <path d="M18 49V15h15.5c8 0 13.5 4.4 13.5 11.4 0 7.1-5.5 11.6-13.5 11.6H27v11H18zm9-18.8h6c3.2 0 5-1.5 5-3.8s-1.8-3.8-5-3.8h-6v7.6z" fill="url(#pGrad)"/>
+  <circle cx="46" cy="45" r="5" fill="#22d3ee"/>
+</svg>
